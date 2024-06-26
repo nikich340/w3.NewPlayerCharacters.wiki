@@ -1,5 +1,3 @@
-## Welcome to the Custom Player Characters (CPC) wiki!
-
 This page is for mod creators, providing details on how to use the mod in their (redkit) projects.
 
 * Video manual: TODO
