@@ -2,6 +2,6 @@
 This page is for mod creators, providing details on how to use the mod in their (redkit) projects.
 
 * Video manual: TODO
-* Installing CPC files in redkit: TODO
+* Installing CPC files in redkit: (https://github.com/nikich340/w3.NewPlayerCharacters/wiki/Installing-CPC-files-in-redkit)
 * Implementing player type & appearance changes in your quest: TODO
 * Quest API functions: TODO
