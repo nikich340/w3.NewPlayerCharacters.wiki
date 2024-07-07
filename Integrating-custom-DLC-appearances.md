@@ -26,7 +26,7 @@ For every effect make sure to change `h_<..>` component name (if you have change
 
     * where **rig** = `male`/`female`/`any`
 
-    * where **slot** = `ENR_RSlotHair`/`ENR_RSlotBody`/`ENR_RSlotTorso`/`ENR_RSlotArms`/`ENR_RSlotGloves`/`ENR_RSlotDress`/`ENR_RSlotLegs`/`ENR_RSlotShoes`/`ENR_RSlotMisc`.  Use the slot which matches best for the template, for example, usually `b_<...>` templates are body (all parts merged), and `t_<...>` are torso (upper body part etc. If your entity includes several parts, for example: gloves (hands) part and legs (then it's probably named as `ag_<...>`) then you with the bigger thing - `ENR_RSlotArms`. The meaning of slots is that there can be only one entity in a slot, except misc (used for items `i_<...>`). So, if user equip some entity with `ENR_RSlotLegs` slot, it will automatically remove old entity equipped in `ENR_RSlotLegs`.
+    * where **slot** = `ENR_GSlotHead`/`ENR_RSlotHair`/`ENR_RSlotBody`/`ENR_RSlotTorso`/`ENR_RSlotArms`/`ENR_RSlotGloves`/`ENR_RSlotDress`/`ENR_RSlotLegs`/`ENR_RSlotShoes`/`ENR_RSlotMisc`.  Use the slot which matches best for the template, for example, usually `b_<...>` templates are body (all parts merged), and `t_<...>` are torso (upper body part etc. If your entity includes several parts, for example: gloves (hands) part and legs (then it's probably named as `ag_<...>`) then you with the bigger thing - `ENR_RSlotArms`. The meaning of slots is that there can be only one entity in a slot, except misc (used for items `i_<...>`). So, if user equip some entity with `ENR_RSlotLegs` slot, it will automatically remove old entity equipped in `ENR_RSlotLegs`.
 
     _optional params:_ 
     * **name_key** is `localisation_key_name` from your xml item defintion, if you have it. 
