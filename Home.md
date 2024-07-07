@@ -2,7 +2,7 @@
 This page is for mod creators, providing details on how to use the mod in their (redkit) projects.
 
 ### Integrating your DLC models (new appearances, clothes, items etc) into CPC mod:
-* Instruction: TODO
+* [Instruction](https://github.com/nikich340/w3.NewPlayerCharacters/wiki/Integrating-custom-DLC-models)
 
 
 ### Integrating CPC mod into your quest:
