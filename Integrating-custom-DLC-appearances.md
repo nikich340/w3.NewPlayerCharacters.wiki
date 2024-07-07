@@ -10,7 +10,7 @@ Here is the list of all vanilla component names (you should not repeat any of th
 If you don't have colorized components, you may ignore this requirement about naming.
 
 **4.** Custom _head entities_ should have CItemEntity class for mimic anims to work.
-Also there should be 8 `toxic_<xxx>_<xxx>` effects inside head entity to correctly react on player intoxication.
+Also there should be 8 `toxic_<xxx>_<xxx>` effects inside head entity to correctly react on player intoxication. You can start with [this Orianna's head entity](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/additional.dlc.post-cook/data/entities/heads/dlc_main/nr_h_01_wa__oriana.w2ent), which already meet all the requirements: 
 For every effect make sure to change `h_<..>` component name (if you have changed it in CMeshComponent - not needed), and Diffuse, Ambient, Normal texture paths to new ones.
 ![image](https://github.com/nikich340/w3.NewPlayerCharacters/assets/11496531/bd075725-ddfc-4380-a4aa-c77935268eae)
 ![image](https://github.com/nikich340/w3.NewPlayerCharacters/assets/11496531/8b43627e-efdf-4e5e-a9e4-745acd2a18d0)
