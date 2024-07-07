@@ -6,8 +6,7 @@ Entities which include another entities as appearances will not work (invisible)
 
 **3.** If your entity _contains coloring entries_, you should give unic name to all colorized components.
 I suggest you to use <modname> as unic prefix for component name.
-Here is the list of all vanilla component names (you should not repeat any of them): [https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/_scripts/AllVanillaComponentNames.json](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/_scripts/AllVanillaComponentNames.json)
-If you don't have colorized components, you may ignore this requirement about naming.
+Here is the list of [all vanilla component names](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/_scripts/AllVanillaComponentNames.json) (you should not repeat any of them). If you don't have colorized components, you may ignore this requirement about components naming.
 
 **4.** Custom _head entities_ should have CItemEntity class for mimic anims to work.
 Also there should be 8 `toxic_<xxx>_<xxx>` effects inside head entity to correctly react on player intoxication. You can start with [this Orianna's head entity](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/additional.dlc.post-cook/data/entities/heads/dlc_main/nr_h_01_wa__oriana.w2ent), which already meet all the requirements: 
@@ -15,7 +14,7 @@ For every effect make sure to change `h_<..>` component name (if you have change
 ![image](https://github.com/nikich340/w3.NewPlayerCharacters/assets/11496531/bd075725-ddfc-4380-a4aa-c77935268eae)
 ![image](https://github.com/nikich340/w3.NewPlayerCharacters/assets/11496531/8b43627e-efdf-4e5e-a9e4-745acd2a18d0)
 
-5. To let CPC mod know about your entities they should be described in json format. Here is the [example json](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/_scripts/DLCCustom/dlcBsbahFringilla.json), which I made myself for [Bsbah's Fringilla Upgrade](https://www.nexusmods.com/witcher3/mods/9092). Here is the description of its params:
+**5.** To let CPC mod know about your entities they should be described in json format. Here is the [example json](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/_scripts/DLCCustom/dlcBsbahFringilla.json), which I made myself for [Bsbah's Fringilla Upgrade](https://www.nexusmods.com/witcher3/mods/9092). Here is the description of its params:
 * **dlc_id** - id from your reddlc file (must be unic), used to check if dlc is installed
 * **dlc_name_key** - localizedNameKey from your reddlc file, used to show localized dlc name
 * **dlc_name_str** - english name of your dlc, used to show dlc name if it is not installed
@@ -40,3 +39,5 @@ For every effect make sure to change `h_<..>` component name (if you have change
 
     You can also define _armor appearance set_, which doesn't change player's current head and hair (so you don't need to include head and hair entities in the list). To do this, simply add special `ARMOR_` prefix to the set name. If your armor set contains some helmet/hood and you need to remove player's hair but leave the head, use `ARMOR_NOHAIR_` prefix.
 ![image](https://github.com/nikich340/w3.NewPlayerCharacters/assets/11496531/25da8ab3-7ce9-47b4-a141-59d0a9dfb00d)
+
+**6.** After you are done, validate your json file ([here](https://jsonlint.com/) for example) and send it to me. On next CPC update I will include this json in building process and your custom dlc appearances will become available for users.
