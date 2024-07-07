@@ -8,7 +8,8 @@ Entities which include another entities as appearances will not work (invisible)
 I suggest you to use <modname> as unic prefix for component name.
 Here is the list of [all vanilla component names](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/_scripts/AllVanillaComponentNames.json) (you should not repeat any of them). If you don't have colorized components, you may ignore this requirement about components naming.
 
-**4.** Custom _head entities_ should have CItemEntity class for mimic anims to work. Also, the name of the head entity should be unic too (`<modid>_h_01_wa__<actor name>.w2ent`, for example).
+**4.** Custom _head entities_ should have CItemEntity class for mimic anims to work. The name of the head entity must be unic too (`<modid>_h_01_wa__<actor name>.w2ent`, for example).
+
 Also there should be 8 `toxic_<xxx>_<xxx>` effects inside head entity to correctly react on player intoxication. You can start with [this Orianna's head entity](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/additional.dlc.post-cook/data/entities/heads/dlc_main/nr_h_01_wa__oriana.w2ent), which already meet all the requirements.  
 
 For every effect make sure to change `h_<..>` component name (if you have changed it in CMeshComponent - not needed), and Diffuse, Ambient, Normal texture paths to new ones.
