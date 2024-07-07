@@ -41,3 +41,5 @@ For every effect make sure to change `h_<..>` component name (if you have change
 ![image](https://github.com/nikich340/w3.NewPlayerCharacters/assets/11496531/25da8ab3-7ce9-47b4-a141-59d0a9dfb00d)
 
 **6.** After you are done, validate your json file ([here](https://jsonlint.com/) for example) and send it to me. On next CPC update I will include this json in building process and your custom dlc appearances will become available for users.
+
+**P.S.** There is no way to include something in CPC setup scene and data entity without bothering me, so please don't hestitate to bother me with your jsons or questions :)
