@@ -14,3 +14,5 @@ Best way imho is to select appearance in game scene, then copy all params from g
 **Optionally**, you may want to lock player changing with `Script [NR_SetPlayerTypeChangeLocked_Q], locked = true` to avoid player changing his type manually. Don't forget to unlock it later with `Script [NR_SetPlayerTypeChangeLocked_Q], locked = false`.
 
 It is also a good idea to save current apperance set with `Script [NR_SaveAppearanceSet_Q]` (if player is using custom type already, to let him return back to his appearance later).
+
+Here you can check [list of all CPC Quest API functions](https://github.com/nikich340/w3.NewPlayerCharacters/wiki/REDKIT:-CPC-Quest-API-functions).
