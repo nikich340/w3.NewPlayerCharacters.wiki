@@ -2,10 +2,6 @@
 
 Changes player entity to specified `playerType`, set head to `headName` (for custom types) and loads apperance from `appearanceEntries` (for custom types), and returns control to questgraph only when everything is ready. It is recommended function in most cases.
 ***
-* _latent quest function **NR_ChangePlayerLatent_Q**(newPlayerType : ENR_PlayerType)_
-
-Changes player entity to specified `newPlayerType` and returns control to questgraph only when everything is ready. It is recommended to use `NR_SetNewPlayerAppearance_Q` instead, for specifying appearance too.
-***
 * _quest function **NR_SaveAppearanceSet_Q**()_
 
 Saves current appearance set, so later player can load it back in player setup scene.
@@ -29,6 +25,10 @@ Updates template under specified `slot` with specified `path` to w2ent. If path 
 * _quest function **NR_UpdateAppearanceItem_Q**(path : String, itemIndex : int)_
 
 Updates item (misc slot) template under specified `itemIndex` with specified `path` to w2ent. If `itemIndex == -1` it adds item to the stack. If path is empty or invalid, it only unloads old item entity under this `itemIndex`.
+***
+* _quest function **NR_IsPlayerCustom_Q**() : bool_
+
+-> returns true if player type is custom (Witcher/Witcheress/Sorceress)
 ***
 * _quest function **NR_IsPlayerFemale_Q**() : bool_
 
@@ -56,7 +56,7 @@ Updates item (misc slot) template under specified `itemIndex` with specified `pa
 ***
 * _quest function **NR_IsModVersionEqualOrHigher_Q**(minVersion : int) : bool_
 
--> returns true if CPC mod version >= `minVersion`. Latest CPC version is `301` (v3.0.1).
+-> returns true if CPC mod version >= `minVersion`. Latest CPC version is `302` (v3.0.2).
 ***
 * _quest function **NR_IsPlayerTypeChangeLocked_Q**() : bool_
 
@@ -73,3 +73,7 @@ Updates item (misc slot) template under specified `itemIndex` with specified `pa
 * _quest function **NR_HasPlayerUnlockedMagicActionAbility_Q**(magicAction : ENR_MagicAction, abilityName : String) : bool_
 
 -> returns true if Sorceress `magicAction` ability with specified `abilityName` is unlocked. You can check spell ability names [here](https://github.com/nikich340/w3.NewPlayerCharacters/blob/dev/mod.scripts/local/newreplacers/NR_MagicManager.ws#L1794).
+***
+* _latent quest function **NR_ChangePlayerLatent_Q**(newPlayerType : ENR_PlayerType)_
+
+Changes player entity to specified `newPlayerType` and returns control to questgraph only when everything is ready. It is recommended to use `NR_SetNewPlayerAppearance_Q` instead, for specifying appearance too.
